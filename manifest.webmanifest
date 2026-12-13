@@ -1,0 +1,12 @@
+{
+  "name": "EduGuard LMS - Ujian & Gameshow",
+  "short_name": "EduGuard",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#6366F1",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
